@@ -1,0 +1,1 @@
+pip install pandas numpy lightgbm scikit-learn matplotlib seaborn jupyterlab scipy xgboost catboost statsmodels tqdm requests optuna optuna-integration[lightgbm]
